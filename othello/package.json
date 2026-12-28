@@ -18,6 +18,6 @@
     "@types/bun": "1.5.0",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.1.2000"
+    "tsrs": "7.1.0"
   }
 }
